@@ -1,0 +1,1 @@
+Hardware hints for BrainPad
