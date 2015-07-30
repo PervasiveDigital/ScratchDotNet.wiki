@@ -1,9 +1,6 @@
-# BrainPad 1.1 Firmware
-
 This firmware image is intended for the GHI Electronics BrainPad board.
 
-## Operation Notes
-
+# Operation
 The current BrainPad .Net Micro Framework binaries from GHI do not support the use of the USB port as a serial port.  For that reason, you must use a serial adapter (preferably USB based) plugged into the BrainPad's expansion port. GHI has indicated that a future version of their binaries for the BrainPad will support using the main USB port. See the "Using Secondary Serial Port" section below for more information.
 
 ## Deploying New Firmware
@@ -18,5 +15,14 @@ The BrainPad firmware has failed to initialize the main USB port as a serial por
 
 You must leave the main USB cable plugged into your computer, because this is where the BrainPad gets its power supply. When running in this mode, you can deploy new firmware at any time, because the BrainPad's Debug/Deploy port remains active even while the Scratch firmware is running.
 
+# Firmware Versions
+[Version 1.2](#v12)
+[Version 1.1](#v11)
+
+# Version 1.2<a name="v12"></a>
+## Known issues
+none
+
+# Version 1.1<a name="v11"></a>
 ## Known Issues
 * Only button inputs are functional - this is a proof-of-concept image.  v1.2 will be fully functional.
