@@ -16,7 +16,9 @@ The BrainPad firmware has failed to initialize the main USB port as a serial por
 You must leave the main USB cable plugged into your computer, because this is where the BrainPad gets its power supply. When running in this mode, you can deploy new firmware at any time, because the BrainPad's Debug/Deploy port remains active even while the Scratch firmware is running.
 
 # Firmware Versions
+
 [Version 1.2](#v12)
+
 [Version 1.1](#v11)
 
 # Version 1.2<a name="v12"></a>
